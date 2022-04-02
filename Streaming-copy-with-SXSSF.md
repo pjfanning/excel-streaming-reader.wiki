@@ -9,6 +9,7 @@ There are a couple of unit tests in excel-streaming-reader that do this. It is n
 The test util code is in [CopyToSXSSFUtil.java](https://github.com/pjfanning/excel-streaming-reader/blob/main/src/test/java/com/github/pjfanning/xlsx/CopyToSXSSFUtil.java).
 
 Pointers:
+* This util requires excel-streaming-reader v4.0.0 and above.
 * You may need to enable/disable features in excel-streaming-reader using the [Builder](https://pjfanning.github.io/excel-streaming-reader/javadocs/3.5.0/com/github/pjfanning/xlsx/StreamingReader.Builder.html).
 * You may need to enable/disable features in [CellCopyPolicy](https://poi.apache.org/apidocs/dev/org/apache/poi/ss/usermodel/CellCopyPolicy.html).
 * Hyperlink support is a little messy based on the fact the hyperlink data (as opposed to the display text for the cell) is stored at the end of the worksheet XML. The util has the logic to workaround this.
