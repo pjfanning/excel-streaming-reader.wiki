@@ -1,3 +1,10 @@
+## Current versions with gradle build
+
+The releases and snapshots are now built with Gradle automatically using Github Actions. Releases are done by adding Git labels with labels
+like 'v4.0.0'. The label should match the version number in the build.gradle file (with the 'v' prefix added).
+
+## Old versions with maven build
+
 `export GPG_TTY=$(tty)`
 
 `./mvnw install`
