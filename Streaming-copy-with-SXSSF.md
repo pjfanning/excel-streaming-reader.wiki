@@ -1,6 +1,6 @@
 excel-streaming-reader supports reading xlsx files. POI's [SXSSFWorkbook](https://poi.apache.org/apidocs/dev/org/apache/poi/xssf/streaming/SXSSFWorkbook.html) can be used to write xlsx files in a streaming way.
 
-If you need to modify an existing xlsx files, it is easiest to use POI's in-memory [XSSFWorkbook](https://poi.apache.org/apidocs/dev/org/apache/poi/xssf/usermodel/XSSFWorkbook.html).
+If you need to modify an existing xlsx file, it is easiest to use POI's in-memory [XSSFWorkbook](https://poi.apache.org/apidocs/dev/org/apache/poi/xssf/usermodel/XSSFWorkbook.html).
 
 If you don't have enough memory available, then reading using excel-streaming-reader and writing using SXSSFWorkbook may work. While writing out, you can make some modifications to the input data.
 
